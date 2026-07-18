@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=EVE Online
+Exec=env "WINEPREFIX=~/.wine_eve" wine "C:\users\$USER\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\CCP Games\EVE Online.lnk"
+Type=Application
+StartupNotify=true
+Comment=EVE Online
+Path=~/.wine_eve/drive_c/users/$USER/AppData/Local/eve-online/app-1.15.2
+Icon=E4D5_eve-online.0
+StartupWMClass=eve-online.exe
