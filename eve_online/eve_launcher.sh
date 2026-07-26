@@ -50,4 +50,7 @@ export __GL_YIELD="USLEEP"
 export INTEL_DEBUG=norbc
 export INTEL_DEBUG=noccs
 
-mangohud gamemoderun wine "C:/users/$USER/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/CCP Games/EVE Online.lnk"
+# with mangohud
+#mangohud gamemoderun wine "C:/users/$USER/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/CCP Games/EVE Online.lnk"
+
+gamemoderun wine "C:/users/$USER/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/CCP Games/EVE Online.lnk"
